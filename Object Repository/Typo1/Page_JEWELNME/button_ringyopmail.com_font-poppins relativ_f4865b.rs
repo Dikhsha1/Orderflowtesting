@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_ringyopmail.com_font-poppins relativ_f4865b</name>
+   <tag></tag>
+   <elementGuidId>54927214-a50a-485a-add7-25f10dcc8a63</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@type='button']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>dd247971-61bd-41ad-8185-f41aa9fbdd0e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>font-poppins relative inline-flex items-center justify-center space-x-2 border cursor-pointer w-48 md:w-auto px-4 py-2 rounded bg-transparent text-premium-black text-base font-normal border-premium-gray-300 border-opacity-25</value>
+      <webElementGuid>70fae7e4-4c69-4d63-a6ea-b0da0f1ff9e6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>831c4f1d-5016-4f0b-963f-8ff550451593</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Resend Password Forgot link</value>
+      <webElementGuid>a6946c73-79cc-41bc-97fe-5485767f268b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;poppins_b9471a19-module__dm-O8q__className h-full font-poppins&quot;]/div[@class=&quot;max-w-[1950px] mx-auto&quot;]/div[@class=&quot;poppins_b9471a19-module__dm-O8q__className h-full font-poppins&quot;]/div[@class=&quot;w-full min-h-screen flex flex-1 flex-col transition-all main bg-premium-gray-200 md:ml-72 md:w-[calc(100%-288px)]&quot;]/div[@class=&quot;pl-9 p-6 pt-6 h-full flex flex-1 flex-col&quot;]/div[@class=&quot;mb-6 py-2&quot;]/section[@class=&quot;p-4 flex flex-col md:flex-row items-center justify-between gap-4 md:gap-6&quot;]/div[@class=&quot;flex flex-col md:flex-row gap-2 md:gap-4 w-full md:w-auto justify-end&quot;]/button[@class=&quot;font-poppins relative inline-flex items-center justify-center space-x-2 border cursor-pointer w-48 md:w-auto px-4 py-2 rounded bg-transparent text-premium-black text-base font-normal border-premium-gray-300 border-opacity-25&quot;]</value>
+      <webElementGuid>cb215a17-cd60-4653-afb9-93d18343c68d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@type='button']</value>
+      <webElementGuid>a86a477c-2f92-48ed-bb52-b0f6a1cb103c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='ring@yopmail.com'])[1]/following::button[1]</value>
+      <webElementGuid>1706b3cd-1a22-4c44-8b4f-503848fd0b0b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='--'])[1]/following::button[1]</value>
+      <webElementGuid>9e575ce0-d47a-4440-be08-847443610c77</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Personal Information'])[1]/preceding::button[3]</value>
+      <webElementGuid>5750bfd3-2e26-4717-92c9-1ba09da5674d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Professional Information'])[1]/preceding::button[3]</value>
+      <webElementGuid>e1e173a0-54b2-44d9-a001-ae16e2810cd1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button</value>
+      <webElementGuid>dbdd02ea-bf4f-42ae-88d3-ff673b3d6d4b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'Resend Password Forgot link' or . = 'Resend Password Forgot link')]</value>
+      <webElementGuid>1234f4b5-f31b-469f-bf8f-1afb2bcd2b86</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

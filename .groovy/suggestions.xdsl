@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<projectSuggestions>
+    <declaringtype type="void">
+        <property isActive="true" isStatic="false" name="WebUI" type="java.lang.Object">
+            <doc/>
+        </property>
+    </declaringtype>
+    <declaringtype type="java.lang.Object">
+        <method isActive="true" isStatic="false" name="click" type="java.lang.Object">
+            <parameters useNamedArguments="false"/>
+            <doc/>
+        </method>
+    </declaringtype>
+</projectSuggestions>

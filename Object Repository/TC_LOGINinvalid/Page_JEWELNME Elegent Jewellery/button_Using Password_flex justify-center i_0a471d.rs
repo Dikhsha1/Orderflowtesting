@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Using Password_flex justify-center i_0a471d</name>
+   <tag></tag>
+   <elementGuidId>8b403054-fa12-4b17-ae53-331bb894a430</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@type='submit']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;Log In&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>3df35bab-28e4-4a9b-9fc7-a45457b39d73</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex justify-center items-center space-x-4 text-sm sm:text-lg border px-8 py-2 border-premium-black cursor-pointer w-full bg-premium-black text-white rounded-sm</value>
+      <webElementGuid>e87e7088-f77b-4913-9ea9-2040dc296b53</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>submit</value>
+      <webElementGuid>4b0a4371-fe4a-4543-8185-24e6580a53f9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Log In</value>
+      <webElementGuid>309aa96e-7ede-4322-8028-83a3d245505b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;__variable_70764f __variable_d59ba8 h-full&quot;]/div[@class=&quot;__variable_70764f __variable_d59ba8 __variable_2a8d32 font-josefin-sans max-w-[1920px] mx-auto h-screen&quot;]/div[@class=&quot;bg-white w-full min-h-[calc(100vh-102px)] flex flex-col justify-between&quot;]/div[@class=&quot;flex justify-center items-center h-full min-h-100vh relative&quot;]/div[@class=&quot;max-w-[700px]  2xl:max-w-[60%] flex flex-1 flex-col justify-center items-center  py-8&quot;]/div[@class=&quot;w-full max-w-[400px] mx-auto my-2&quot;]/div[@class=&quot;px-4 flex flex-1 flex-col&quot;]/div[@class=&quot;w-full text-lg&quot;]/form[1]/div[@class=&quot;space-y-6 flex flex-col&quot;]/button[@class=&quot;flex justify-center items-center space-x-4 text-sm sm:text-lg border px-8 py-2 border-premium-black cursor-pointer w-full bg-premium-black text-white rounded-sm&quot;]</value>
+      <webElementGuid>9f065188-028b-4643-b123-08daea4d0cea</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@type='submit']</value>
+      <webElementGuid>939ff5f4-802b-473e-bed5-2a6652515c5b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Using Password'])[1]/following::button[2]</value>
+      <webElementGuid>b471421e-6e5b-42db-926a-1acb79939d75</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Using OTP'])[1]/following::button[2]</value>
+      <webElementGuid>22f75e58-6e33-4904-8a94-32320048402a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Forgot password?'])[1]/preceding::button[1]</value>
+      <webElementGuid>d289872b-eb59-434f-b4bf-680ddd6144cf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Register'])[1]/preceding::button[1]</value>
+      <webElementGuid>fb2e4f51-afa3-4af9-ae62-c0bb3d75e939</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//form/div[4]/button</value>
+      <webElementGuid>cffbcd17-cb74-4b54-ad53-a290f3d8a896</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'submit' and (text() = 'Log In' or . = 'Log In')]</value>
+      <webElementGuid>5f5b98e2-b86c-4f32-aa6f-92fb3ff1fbfb</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

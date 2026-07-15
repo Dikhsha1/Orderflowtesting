@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_1</name>
+   <tag></tag>
+   <elementGuidId>18091105-70f1-4e73-afc4-fd83047aaf78</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='OTP'])[1]/following::p[3]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>7d57c804-8242-4c51-8310-213228628e39</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Verify</value>
+      <webElementGuid>bf946d0a-36c2-48f1-a3f5-18a24df00383</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;josefin_sans_9002ed22-module__q_Qh0q__variable playfair_display_d5e96310-module__5y2EIq__variable h-full&quot;]/div[@class=&quot;josefin_sans_9002ed22-module__q_Qh0q__variable playfair_display_d5e96310-module__5y2EIq__variable bebas_neue_fe6eb586-module__HNv-IG__variable font-josefin-sans max-w-[1920px] mx-auto h-screen&quot;]/div[@class=&quot;bg-white w-full&quot;]/div[@class=&quot;w-full max-w-[400px] mx-auto my-2&quot;]/div[@class=&quot;px-4 flex flex-1 flex-col&quot;]/div[@class=&quot;w-full text-lg&quot;]/div[1]/form[1]/div[@class=&quot;w-full&quot; mt-4&quot;]/button[@class=&quot;flex justify-center items-center space-x-4 text-sm sm:text-lg border px-8 py-2 border-premium-black cursor-not-allowed w-full bg-premium-black text-white rounded-sm mt-2 mb-6&quot;]/p[1]</value>
+      <webElementGuid>b8a002a7-c6b3-4bc2-9624-9d9f2954ea49</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='OTP'])[1]/following::p[3]</value>
+      <webElementGuid>d94fb899-60bf-46b0-95f0-057ccdbf24e4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[3]/following::p[4]</value>
+      <webElementGuid>79a55905-ec52-4ca0-8490-0f86c90f94ee</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Term &amp; Condition'])[1]/preceding::p[1]</value>
+      <webElementGuid>d49a46c3-3b62-45e4-ad20-d6c0d495e9eb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Log In'])[1]/preceding::p[2]</value>
+      <webElementGuid>9fd1c711-5bbf-47e2-afc6-675377af2953</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Verify']/parent::*</value>
+      <webElementGuid>990043de-fb75-4043-8cd2-30a9fc5769c6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//form/div[4]/button/p</value>
+      <webElementGuid>fb4ba26f-d185-4f84-a47b-884cdbd25efe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[(text() = 'Verify' or . = 'Verify')]</value>
+      <webElementGuid>0a986715-01c2-4ab6-a360-cb3c0b78f64a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

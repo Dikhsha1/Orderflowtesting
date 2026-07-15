@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Filter_w-full p-2.5 mb-6px flex item_785427</name>
+   <tag></tag>
+   <elementGuidId>b9e89cbb-b79e-4e1a-a6ee-b416dd5e2214</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//button[@type='button'])[8]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>804a2571-9e9b-4e1b-8190-93190044cae3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>b3a4b9ee-063b-43f9-be6e-04d74064fad2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full p-2.5 mb-[6px] flex items-center text-sm text-premium-black whitespace-nowrap gap-2 transition-colors duration-200 hover:bg-[#F2F2F7] border-b-0</value>
+      <webElementGuid>ff1f96cf-00f1-46b9-b0d5-c8fbce44ebc4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>menuitem</value>
+      <webElementGuid>bfd0b638-d8ff-4bd8-af9c-ddda9c81d7dc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>All Departments</value>
+      <webElementGuid>42f1d1db-feb5-4e67-bf9d-b31d22128d2f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;poppins_b9471a19-module__dm-O8q__className h-full font-poppins&quot;]/div[@class=&quot;max-w-[1950px] mx-auto&quot;]/div[@class=&quot;poppins_b9471a19-module__dm-O8q__className h-full font-poppins&quot;]/div[@class=&quot;w-full min-h-screen flex flex-1 flex-col transition-all main bg-premium-gray-200 md:ml-72 md:w-[calc(100%-288px)]&quot;]/div[@class=&quot;pl-9 p-6 pt-6 h-full flex flex-1 flex-col&quot;]/div[@class=&quot;bg-white h-[calc(100%-166px)] rounded-3xl p-5&quot;]/div[@class=&quot;h-full flex flex-1 flex-col bg-premium-white font-poppins&quot;]/div[@class=&quot;overflow-x-auto&quot;]/div[@class=&quot;flex justify-between&quot;]/div[@class=&quot;inline-block text-left relative&quot;]/div[@class=&quot;absolute right-0 min-w-48 bg-white z-10 w-auto p-2.5 shadow-[0_0_6px_0_rgba(0,0,0,0.23)] rounded-[10px] mt-2 !mt-2 min-w-[280px]! mr-0.5 max-h-[220px] overflow-y-auto no-scrollbar&quot;]/button[@class=&quot;w-full p-2.5 mb-[6px] flex items-center text-sm text-premium-black whitespace-nowrap gap-2 transition-colors duration-200 hover:bg-[#F2F2F7] border-b-0&quot;]</value>
+      <webElementGuid>78c8a6f9-a2b6-4ddc-b7fa-ae9feb4543f7</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//button[@type='button'])[8]</value>
+      <webElementGuid>36f8b959-eae5-4a12-91f5-a52117a5334a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Filter'])[1]/following::button[1]</value>
+      <webElementGuid>17e04a32-b05e-4ed8-9bdb-105f9687d804</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Add New'])[1]/following::button[3]</value>
+      <webElementGuid>e3b08f62-be3c-4bab-b4a9-7c65a4ff7df4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Hr Department'])[1]/preceding::button[1]</value>
+      <webElementGuid>67f16fc2-135c-4d7a-95a3-552cb5ff90ce</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Role ID'])[1]/preceding::button[2]</value>
+      <webElementGuid>bed4403f-1b50-48d8-9c69-bb7121ccf765</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='All Departments']/parent::*</value>
+      <webElementGuid>0620d732-e0ec-487b-9b83-b7f220b3b678</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[2]/div/div/div[2]/div/button</value>
+      <webElementGuid>4b2a2e49-8337-4416-9e5e-4076025840a1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'All Departments' or . = 'All Departments')]</value>
+      <webElementGuid>c1137fc0-d16a-4c36-b62c-c64e05edad7b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

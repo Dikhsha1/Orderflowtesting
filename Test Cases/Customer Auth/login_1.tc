@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Positive test case</description>
+   <name>login_1</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a97895b4-d887-4da0-b11a-b09b0ab3bcf6</testCaseGuid>
+</TestCaseEntity>

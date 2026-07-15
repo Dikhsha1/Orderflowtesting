@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Flow has been covered the order flow step via step &#xd;
+first login and choose the product from the menubar</description>
+   <name>Order_1</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>03ce7b57-2d03-46fc-9165-943d59a73898</testCaseGuid>
+</TestCaseEntity>

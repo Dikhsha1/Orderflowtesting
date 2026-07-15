@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p</name>
+   <tag></tag>
+   <elementGuidId>e8566555-8f7a-4fc9-8d5b-63eee6288aca</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='`'])[1]/following::p[3]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>29121aa7-558b-4949-89b9-e7ba9292e2e2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Mobile</value>
+      <webElementGuid>1851cdea-2e55-4e6c-bc44-780e05e5a1c2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;josefin_sans_9002ed22-module__q_Qh0q__variable playfair_display_d5e96310-module__5y2EIq__variable h-full&quot;]/div[@class=&quot;josefin_sans_9002ed22-module__q_Qh0q__variable playfair_display_d5e96310-module__5y2EIq__variable bebas_neue_fe6eb586-module__HNv-IG__variable font-josefin-sans max-w-[1920px] mx-auto h-screen&quot;]/div[@class=&quot;bg-white w-full&quot;]/div[@class=&quot;flex justify-center items-center h-full min-h-100vh relative&quot;]/div[@class=&quot;max-w-[700px]  2xl:max-w-[60%] flex flex-1 flex-col justify-center items-center  pt-8&quot;]/div[@class=&quot;flex justify-center items-start space-x-10 py-6&quot;]/button[@class=&quot;flex justify-center items-center space-x-4 sm:text-lg px-8 py-2 border-premium-black cursor-pointer drop-shadow-lg bg-white rounded-lg text-lg border border-solid text-premium-black&quot;]/p[1]</value>
+      <webElementGuid>25696c3c-e580-441c-8610-f0448b1cb65f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='`'])[1]/following::p[3]</value>
+      <webElementGuid>d8c8a73f-bf18-4889-ac23-1d6c8ddadd58</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[1]/preceding::p[2]</value>
+      <webElementGuid>c810d799-9a94-4a15-81ae-5b2e29bd7169</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[2]/preceding::p[3]</value>
+      <webElementGuid>570e26e7-2a04-4a50-9247-1f621bea33b0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Mobile']/parent::*</value>
+      <webElementGuid>fd83ec08-ad8b-4416-9595-9f2672fa6839</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button/p</value>
+      <webElementGuid>a1be5d2a-be9e-41fb-bcf3-c7d3073b2564</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[(text() = 'Mobile' or . = 'Mobile')]</value>
+      <webElementGuid>54bcb860-6d61-49c0-af11-013ae3bfb8cb</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

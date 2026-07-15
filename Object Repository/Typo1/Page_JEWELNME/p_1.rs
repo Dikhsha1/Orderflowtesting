@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_1</name>
+   <tag></tag>
+   <elementGuidId>9c02dcfb-8807-43df-9aa6-5ec46243437c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[2]/following::p[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>33e018ba-5cde-480a-a2c6-5e613db56e23</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Cancel</value>
+      <webElementGuid>524cc14d-5817-4975-9c49-b762e3acfd56</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;poppins_b9471a19-module__dm-O8q__className h-full font-poppins&quot;]/div[@class=&quot;max-w-[1950px] mx-auto&quot;]/div[@class=&quot;poppins_b9471a19-module__dm-O8q__className h-full font-poppins&quot;]/div[@class=&quot;w-full min-h-screen flex flex-1 flex-col transition-all main bg-premium-gray-200 md:ml-72 md:w-[calc(100%-288px)]&quot;]/div[@class=&quot;pl-9 p-6 pt-6 h-full flex flex-1 flex-col&quot;]/div[@class=&quot;bg-white h-[calc(100%-166px)] rounded-3xl p-5&quot;]/div[5]/div[@class=&quot;h-full overflow-auto no-scrollbar px-10 pb-10 pt-6&quot;]/form[@class=&quot;flex flex-col h-full font-poppins&quot;]/div[@class=&quot;flex justify-end gap-4  max-w-[100%]&quot;]/button[@class=&quot;font-poppins relative inline-flex items-center justify-center space-x-2 border border-premium-black cursor-pointer p-2.5 min-w-28 rounded bg-Premium-cancel-btn-grey border-none text-premium-gray-800 text-base font-normal&quot;]/p[1]</value>
+      <webElementGuid>8db22380-6e69-4b97-a852-b28ec0affc56</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[2]/following::p[2]</value>
+      <webElementGuid>8bf207b4-399d-497d-8e11-cbf0ec1c5ed4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Select Department lead'])[1]/following::p[3]</value>
+      <webElementGuid>6c110e38-a96b-44b1-b4f2-9ae2e972c00e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Are you sure?'])[2]/preceding::p[2]</value>
+      <webElementGuid>ebf65da9-5232-4a5a-b523-53b4f1221347</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//form/div[2]/button/p</value>
+      <webElementGuid>8b361155-2e95-45a5-8b5b-738d5bd2d73a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[(text() = 'Cancel' or . = 'Cancel')]</value>
+      <webElementGuid>0c210ba5-e385-48f7-9727-bec061f218e5</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

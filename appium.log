@@ -1,0 +1,280 @@
+[38;5;112m[Appium][0m Welcome to Appium v3.1.0
+[38;5;112m[Appium][0m Non-default server args:
+[38;5;112m[Appium][0m { basePath: [32m'/wd/hub'[39m, loglevel: [32m'info'[39m, port: [33m52364[39m }
+[38;5;112m[Appium][0m Attempting to load driver uiautomator2...
+[38;5;112m[Appium][0m Appium REST http interface listener started on http://0.0.0.0:52364/wd/hub
+[38;5;112m[Appium][0m You can provide the following URLs in your client code to connect to this server:
+	http://192.168.1.7:52364/wd/hub
+	http://127.0.0.1:52364/wd/hub (only accessible from the same host)
+[38;5;112m[Appium][0m Available drivers:
+[38;5;112m[Appium][0m   - uiautomator2@6.1.0 (automationName 'UiAutomator2')
+[38;5;112m[Appium][0m No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
+[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/status[39m [90m[39m
+[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/status [39m[32m200[39m [90m5 ms - 110[39m [90m[39m
+[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/status[39m [90m[39m
+[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/status [39m[32m200[39m [90m1 ms - 110[39m [90m[39m
+[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session[39m [90m{"capabilities":{"firstMatch":[{"appium:app":"C:\\Users\\Diksha Rana\\Downloads\\app-release 30-10-2025 10_01_39_921.apk","appium:autoGrantPermissions":true,"appium:automationName":"uiautomator2","appium:deviceName":"Google Pixel 4a (Android 13)","appium:fullReset":false,"appium:newCommandTimeout":1800,"appium:noReset":true,"appium:platformName":"ANDROID","appium:platformVersion":"13","appium:systemPort":60260,"appium:udid":"18051JEC208233","platformName":"ANDROID"}]},"desiredCapabilities":{"appium:app":"C:\\Users\\Diksha Rana\\Downloads\\app-release 30-10-2025 10_01_39_921.apk","appium:autoGrantPermissions":true,"appium:automationName":"uiautomator2","appium:deviceName":"Google Pixel 4a (Android 13)","appium:fullReset":false,"appium:newCommandTimeout":1800,"appium:noReset":true,"appium:platformName":"ANDROID","appium:platformVersion":"13","appium:systemPort":60260,"appium:udid":"18051JEC208233"}}[39m
+[38;5;123m[BaseDriver][0m The following arguments are not known and will be ignored: desiredCapabilities
+[38;5;123m[BaseDriver][0m Ignoring capability 'appium:platformName=ANDROID' and using capability 'platformName=ANDROID'
+[38;5;123m[BaseDriver][0m The capabilities ["platformName"] are standard capabilities and do not require "appium:" prefix
+[38;5;112m[Appium][0m Attempting to find matching driver for automationName 'uiautomator2' and platformName 'ANDROID'
+[38;5;112m[Appium][0m The 'uiautomator2' driver was installed and matched caps.
+[38;5;112m[Appium][0m Will require it at C:\Users\Diksha Rana\.appium\node_modules\appium-uiautomator2-driver
+[38;5;92m[AppiumDriver@276e][0m Appium v3.1.0 creating new AndroidUiautomator2Driver (v6.1.0) session
+[38;5;92m[AppiumDriver@276e][0m Checking BaseDriver versions for Appium and AndroidUiautomator2Driver
+[38;5;92m[AppiumDriver@276e][0m Appium's BaseDriver version is 10.1.0
+[38;5;92m[AppiumDriver@276e][0m AndroidUiautomator2Driver's BaseDriver version is 10.1.0
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Session created with session id: 4a98f8b1-d119-4fb9-9c8c-938f33446e75
+[38;5;49m[4a98f8b1][0m[38;5;229m[ADB][0m Found 1 'build-tools' folders under 'C:\Users\Diksha Rana\.katalon\tools\android_sdk' (newest first):
+[38;5;49m[4a98f8b1][0m[38;5;229m[ADB][0m     C:\Users\Diksha Rana\.katalon\tools\android_sdk\build-tools\29.0.3
+[38;5;49m[4a98f8b1][0m[38;5;229m[ADB][0m Using 'adb.exe' from 'C:\Users\Diksha Rana\.katalon\tools\android_sdk\platform-tools\adb.exe'
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Retrieving device list
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Using device: 18051JEC208233
+[38;5;49m[4a98f8b1][0m[38;5;229m[ADB][0m Using 'adb.exe' from 'C:\Users\Diksha Rana\.katalon\tools\android_sdk\platform-tools\adb.exe'
+[38;5;49m[4a98f8b1][0m[38;5;123m[BaseDriver][0m Using local app 'C:\Users\Diksha Rana\Downloads\app-release 30-10-2025 10_01_39_921.apk'
+[38;5;49m[4a98f8b1][0m[38;5;229m[ADB][0m Getting device platform version
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Relaxing hidden api policy
+[38;5;49m[4a98f8b1][0m[38;5;229m[ADB][0m Using 'aapt2.exe' from 'C:\Users\Diksha Rana\.katalon\tools\android_sdk\build-tools\29.0.3\aapt2.exe'
+[38;5;49m[4a98f8b1][0m[38;5;229m[ADB][0m Package name: 'com.jewellprojectnew'
+[38;5;49m[4a98f8b1][0m[38;5;229m[ADB][0m Main activity name: 'com.jewellprojectnew.MainActivity'
+[38;5;49m[4a98f8b1][0m[38;5;229m[ADB][0m Using 'apksigner.jar' from 'C:\Users\Diksha Rana\.katalon\tools\android_sdk\build-tools\29.0.3\lib\apksigner.jar'
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Server packages are not going to be (re)installed
+[38;5;49m[4a98f8b1][0m[38;5;229m[ADB][0m Adding packages ["io.appium.settings","io.appium.uiautomator2.server","io.appium.uiautomator2.server.test"] to Doze whitelist
+[38;5;49m[4a98f8b1][0m[38;5;229m[ADB][0m 'C:\Users\Diksha Rana\Downloads\app-release 30-10-2025 10_01_39_921.apk' is signed with a non-default certificate
+[38;5;49m[4a98f8b1][0m[38;5;229m[ADB][0m The application at 'C:\Users\Diksha Rana\Downloads\app-release 30-10-2025 10_01_39_921.apk' will not be cached, because the device under test has confirmed the support of streamed installs
+[38;5;49m[4a98f8b1][0m[38;5;229m[ADB][0m The installation of 'app-release 30-10-2025 10_01_39_921.apk' took 6561ms
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Starting UIAutomator2 server 9.1.1
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Using UIAutomator2 server from 'C:\Users\Diksha Rana\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-v9.1.1.apk' and test from 'C:\Users\Diksha Rana\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-debug-androidTest.apk'
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Waiting up to 30000ms for UiAutomator2 to be online...
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m socket hang up
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m socket hang up
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m socket hang up
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Determined the downstream protocol as 'W3C'
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Screen already unlocked, doing nothing
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Starting 'com.jewellprojectnew/com.jewellprojectnew.MainActivity' and waiting for 'com.jewellprojectnew/com.jewellprojectnew.MainActivity'
+[38;5;49m[4a98f8b1][0m[38;5;92m[AppiumDriver@276e][0m New AndroidUiautomator2Driver session created successfully, session 4a98f8b1-d119-4fb9-9c8c-938f33446e75 added to master session list
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session [39m[32m200[39m [90m14437 ms - 1294[39m [90m[39m
+[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/status[39m [90m[39m
+[38;5;86m[HTTP][0m [37m<-- GET /status [39m[33m404[39m [90m10 ms - 3223[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":60000}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m3 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Replacing sessionId daa7d5bc-a1cb-4ad5-aec7-7c3fd6871c86 with 4a98f8b1-d119-4fb9-9c8c-938f33446e75
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source [39m[32m200[39m [90m692 ms - 19752[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot [39m[32m200[39m [90m783 ms - 123652[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Replacing sessionId daa7d5bc-a1cb-4ad5-aec7-7c3fd6871c86 with 4a98f8b1-d119-4fb9-9c8c-938f33446e75
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source [39m[32m200[39m [90m171 ms - 19752[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot [39m[32m200[39m [90m376 ms - 123952[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m2 ms - 46[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":0}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m2 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements[39m [90m{"using":"xpath","value":"//*[@class = 'android.view.ViewGroup' and (@text = '' or . = '')]"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements [39m[32m200[39m [90m396 ms - 1803[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":60000}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m1 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010b-ffff-ffff00000009/click[39m [90m{"id":"00000000-0000-010b-ffff-ffff00000009"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010b-ffff-ffff00000009/click [39m[32m200[39m [90m87 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Replacing sessionId daa7d5bc-a1cb-4ad5-aec7-7c3fd6871c86 with 4a98f8b1-d119-4fb9-9c8c-938f33446e75
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source [39m[32m200[39m [90m148 ms - 19752[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot [39m[32m200[39m [90m375 ms - 124076[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m1 ms - 46[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":0}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m1 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements[39m [90m{"using":"xpath","value":"//*[@class = 'android.widget.TextView' and (@text = 'Start MJP' or . = 'Start MJP')]"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements [39m[32m200[39m [90m246 ms - 139[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":60000}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m2 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010b-ffff-ffff0000001b/click[39m [90m{"id":"00000000-0000-010b-ffff-ffff0000001b"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010b-ffff-ffff0000001b/click [39m[32m200[39m [90m67 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Replacing sessionId daa7d5bc-a1cb-4ad5-aec7-7c3fd6871c86 with 4a98f8b1-d119-4fb9-9c8c-938f33446e75
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source [39m[32m200[39m [90m718 ms - 35237[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot [39m[32m200[39m [90m421 ms - 164940[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m1 ms - 46[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":0}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m1 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements[39m [90m{"using":"xpath","value":"//*[@class = 'android.widget.TextView' and (@text = '▼' or . = '▼')]"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements [39m[32m200[39m [90m450 ms - 267[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":60000}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m1 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010b-ffff-ffff00000032/click[39m [90m{"id":"00000000-0000-010b-ffff-ffff00000032"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010b-ffff-ffff00000032/click [39m[32m200[39m [90m81 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Replacing sessionId daa7d5bc-a1cb-4ad5-aec7-7c3fd6871c86 with 4a98f8b1-d119-4fb9-9c8c-938f33446e75
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source [39m[32m200[39m [90m417 ms - 13905[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot [39m[32m200[39m [90m379 ms - 154440[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Replacing sessionId daa7d5bc-a1cb-4ad5-aec7-7c3fd6871c86 with 4a98f8b1-d119-4fb9-9c8c-938f33446e75
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source [39m[32m200[39m [90m131 ms - 13905[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot [39m[32m200[39m [90m380 ms - 154440[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m1 ms - 46[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":0}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m1 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements[39m [90m{"using":"xpath","value":"//*[@class = 'android.widget.TextView' and (@text = 'MJP Platinum' or . = 'MJP Platinum')]"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements [39m[32m200[39m [90m189 ms - 139[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":60000}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m2 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010c-ffff-ffff0000005f/click[39m [90m{"id":"00000000-0000-010c-ffff-ffff0000005f"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010c-ffff-ffff0000005f/click [39m[32m200[39m [90m115 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Replacing sessionId daa7d5bc-a1cb-4ad5-aec7-7c3fd6871c86 with 4a98f8b1-d119-4fb9-9c8c-938f33446e75
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source [39m[32m200[39m [90m368 ms - 35283[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot [39m[32m200[39m [90m359 ms - 170616[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m2 ms - 46[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":0}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m4 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements[39m [90m{"using":"xpath","value":"//*[@class = 'android.widget.EditText' and (@text = 'Amount (50000 -\n100000)' or . = 'Amount (50000 -\n100000)')]"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements [39m[32m200[39m [90m399 ms - 139[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":60000}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m2 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010b-ffff-ffff00000036/value[39m [90m{"id":"00000000-0000-010b-ffff-ffff00000036","value":["5","0","0","0","0"],"text":"50000"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;123m[BaseDriver][0m The following arguments are not known and will be ignored: value
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010b-ffff-ffff00000036/value [39m[32m200[39m [90m587 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Replacing sessionId daa7d5bc-a1cb-4ad5-aec7-7c3fd6871c86 with 4a98f8b1-d119-4fb9-9c8c-938f33446e75
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source [39m[32m200[39m [90m450 ms - 35262[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot [39m[32m200[39m [90m385 ms - 163660[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m1 ms - 46[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":0}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m2 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements[39m [90m{"using":"xpath","value":"//*[@class = 'android.widget.EditText' and (@text = 'Months (6 - 12)' or . = 'Months (6 - 12)')]"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements [39m[32m200[39m [90m332 ms - 139[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":60000}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m3 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010b-ffff-ffff00000038/click[39m [90m{"id":"00000000-0000-010b-ffff-ffff00000038"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010b-ffff-ffff00000038/click [39m[32m200[39m [90m1040 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Replacing sessionId daa7d5bc-a1cb-4ad5-aec7-7c3fd6871c86 with 4a98f8b1-d119-4fb9-9c8c-938f33446e75
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source [39m[32m200[39m [90m213 ms - 25429[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot [39m[32m200[39m [90m412 ms - 189332[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m1 ms - 46[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":0}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m1 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements[39m [90m{"using":"xpath","value":"//*[@class = 'android.widget.LinearLayout' and (@text = '' or . = '')]"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements [39m[32m200[39m [90m331 ms - 267[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":60000}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m2 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010b-ffff-ffff00000000/click[39m [90m{"id":"00000000-0000-010b-ffff-ffff00000000"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010b-ffff-ffff00000000/click [39m[32m200[39m [90m75 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Replacing sessionId daa7d5bc-a1cb-4ad5-aec7-7c3fd6871c86 with 4a98f8b1-d119-4fb9-9c8c-938f33446e75
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source [39m[32m200[39m [90m395 ms - 34497[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot [39m[32m200[39m [90m366 ms - 168656[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m2 ms - 46[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":0}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m3 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements[39m [90m{"using":"xpath","value":"//*[@class = 'android.widget.EditText' and (@text = 'Months (6 - 12)' or . = 'Months (6 - 12)')]"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements [39m[32m200[39m [90m180 ms - 139[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":60000}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m2 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010b-ffff-ffff00000038/value[39m [90m{"id":"00000000-0000-010b-ffff-ffff00000038","value":["7"],"text":"7"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;123m[BaseDriver][0m The following arguments are not known and will be ignored: value
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010b-ffff-ffff00000038/value [39m[32m200[39m [90m554 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Replacing sessionId daa7d5bc-a1cb-4ad5-aec7-7c3fd6871c86 with 4a98f8b1-d119-4fb9-9c8c-938f33446e75
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source [39m[32m200[39m [90m251 ms - 34484[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot [39m[32m200[39m [90m391 ms - 162344[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m1 ms - 46[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":0}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m1 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements[39m [90m{"using":"xpath","value":"//*[@class = 'android.widget.TextView' and (@text = '▼' or . = '▼')]"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements [39m[32m200[39m [90m365 ms - 267[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":60000}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m2 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010b-ffff-ffff00000032/click[39m [90m{"id":"00000000-0000-010b-ffff-ffff00000032"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010b-ffff-ffff00000032/click [39m[32m200[39m [90m73 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Replacing sessionId daa7d5bc-a1cb-4ad5-aec7-7c3fd6871c86 with 4a98f8b1-d119-4fb9-9c8c-938f33446e75
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source [39m[32m200[39m [90m385 ms - 13905[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot [39m[32m200[39m [90m381 ms - 149824[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m1 ms - 46[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":0}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m1 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements[39m [90m{"using":"xpath","value":"//*[@class = 'android.widget.TextView' and (@text = 'MJP Platinum' or . = 'MJP Platinum')]"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements [39m[32m200[39m [90m173 ms - 139[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":60000}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m2 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010d-ffff-ffff00000074/click[39m [90m{"id":"00000000-0000-010d-ffff-ffff00000074"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010d-ffff-ffff00000074/click [39m[32m200[39m [90m77 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Replacing sessionId daa7d5bc-a1cb-4ad5-aec7-7c3fd6871c86 with 4a98f8b1-d119-4fb9-9c8c-938f33446e75
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source [39m[32m200[39m [90m373 ms - 34484[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot [39m[32m200[39m [90m336 ms - 162368[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m1 ms - 46[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":0}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m1 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements[39m [90m{"using":"xpath","value":"//*[@class = 'android.widget.TextView' and (@text = '▼' or . = '▼')]"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/elements [39m[32m200[39m [90m327 ms - 267[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts[39m [90m{"implicit":60000}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/timeouts [39m[32m200[39m [90m2 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010b-ffff-ffff00000032/click[39m [90m{"id":"00000000-0000-010b-ffff-ffff00000032"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/element/00000000-0000-010b-ffff-ffff00000032/click [39m[32m200[39m [90m1429 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Replacing sessionId daa7d5bc-a1cb-4ad5-aec7-7c3fd6871c86 with 4a98f8b1-d119-4fb9-9c8c-938f33446e75
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source [39m[32m200[39m [90m105 ms - 13905[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot [39m[32m200[39m [90m375 ms - 150208[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/contexts[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m CDP data for 'WEBVIEW_stetho_com.google.android.apps.messaging' cannot be collected. Original error: socket hang up
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Skipping the webview 'WEBVIEW_stetho_com.google.android.apps.messaging' at '@stetho_com.google.android.apps.messaging_devtools_remote' since it has reported having zero pages
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/contexts [39m[32m200[39m [90m182 ms - 24[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/context[39m [90m{"name":"NATIVE_APP"}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/context [39m[32m200[39m [90m1 ms - 14[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Replacing sessionId daa7d5bc-a1cb-4ad5-aec7-7c3fd6871c86 with 4a98f8b1-d119-4fb9-9c8c-938f33446e75
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/source [39m[32m200[39m [90m275 ms - 34484[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot[39m [90m{}[39m
+[38;5;49m[4a98f8b1][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/4a98f8b1-d119-4fb9-9c8c-938f33446e75/screenshot [39m[32m200[39m [90m344 ms - 162780[39m [90m[39m
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Shutting down because we waited 1800 seconds for a command
+[38;5;49m[4a98f8b1][0m[38;5;92m[AppiumDriver@276e][0m Ending session, cause was 'New Command Timeout of 1800 seconds expired. Try customizing the timeout using the 'newCommandTimeout' desired capability'
+[38;5;49m[4a98f8b1][0m[38;5;92m[AppiumDriver@276e][0m Removing session '4a98f8b1-d119-4fb9-9c8c-938f33446e75' from our master session list
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Did not get the confirmation of UiAutomator2 server session deletion. Original error: 'DELETE /' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+[38;5;49m[4a98f8b1][0m[38;5;229m[ADB][0m Error sending command, reconnecting device and retrying: shell,ps,-A
+[38;5;49m[4a98f8b1][0m[38;5;229m[ADB][0m Error sending command, reconnecting device and retrying: shell,am,force-stop,io.appium.uiautomator2.server.test
+[38;5;49m[4a98f8b1][0m[38;5;229m[ADB][0m Error sending command, reconnecting device and retrying: shell,am,force-stop,io.appium.uiautomator2.server
+[38;5;49m[4a98f8b1][0m[38;5;229m[ADB][0m Error sending command, reconnecting device and retrying: shell,dumpsys,activity,services,io.appium.settings/.recorder.RecorderService
+[38;5;49m[4a98f8b1][0m[38;5;229m[ADB][0m Error sending command, reconnecting device and retrying: forward,--remove,tcp:60260
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Unable to remove system port forward: Could not find a connected Android device in 20000ms
+[38;5;49m[4a98f8b1][0m[38;5;-33m[AndroidUiautomator2Driver@49e8][0m Restoring hidden api policy to the device default configuration
+[38;5;49m[4a98f8b1][0m[38;5;229m[ADB][0m Error sending command, reconnecting device and retrying: shell,settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy

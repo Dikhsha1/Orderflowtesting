@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>form_Define a role name and assign permissi_bc8f92</name>
+   <tag></tag>
+   <elementGuidId>717c27b8-062e-4f56-8ea0-651d35243d48</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//form[@action='#']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>form.flex.flex-col.h-full.font-poppins.bg-white.mt-12</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>form</value>
+      <webElementGuid>0452b392-abe6-43ae-81ed-11fb3acc0b9b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>action</name>
+      <type>Main</type>
+      <value>#</value>
+      <webElementGuid>aa9eb762-74ac-423b-87da-8359bdb75ca8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>autocomplete</name>
+      <type>Main</type>
+      <value>off</value>
+      <webElementGuid>5edc7f24-295d-4606-a8ad-14dd104bffe2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex flex-col h-full font-poppins bg-white  mt-12</value>
+      <webElementGuid>fdfb4052-849e-46b8-aaf3-eaf6b5570b60</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Role Name*Select Department*Select a departmentDescriptionMax 100 wordsRole PermissionsFullViewCreateEditDeleteMJP managementOrganisation ControlCustomer Relationship ManagementOffersStyle managementOrder managementProduct managementPrice managementCancelAdd Role</value>
+      <webElementGuid>842575ba-6126-41b0-a9cc-5f6514dffca5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;poppins_b9471a19-module__dm-O8q__className h-full font-poppins&quot;]/div[@class=&quot;max-w-[1950px] mx-auto&quot;]/div[@class=&quot;poppins_b9471a19-module__dm-O8q__className h-full font-poppins&quot;]/div[@class=&quot;w-full min-h-screen flex flex-1 flex-col transition-all main bg-premium-gray-200 md:ml-72 md:w-[calc(100%-288px)]&quot;]/div[@class=&quot;pl-9 p-6 pt-6 h-full flex flex-1 flex-col&quot;]/div[@class=&quot;bg-white h-[calc(100%-166px)] rounded-3xl p-5&quot;]/div[5]/div[@class=&quot;h-full overflow-auto no-scrollbar px-10 pb-10 pt-6&quot;]/div[@class=&quot;mb-5&quot;]/form[@class=&quot;flex flex-col h-full font-poppins bg-white  mt-12&quot;]</value>
+      <webElementGuid>778821b6-1265-4d76-87b0-dfcf44ccc77e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//form[@action='#']</value>
+      <webElementGuid>f5409d22-0703-4103-aa17-4adaef8c8524</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Define a role name and assign permissions.'])[1]/following::form[1]</value>
+      <webElementGuid>e1a883ba-fa67-422a-a3fd-d616bff282c0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//form</value>
+      <webElementGuid>5ca5ac80-1e86-495e-9e56-06eec26d3cff</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//form[(text() = 'Role Name*Select Department*Select a departmentDescriptionMax 100 wordsRole PermissionsFullViewCreateEditDeleteMJP managementOrganisation ControlCustomer Relationship ManagementOffersStyle managementOrder managementProduct managementPrice managementCancelAdd Role' or . = 'Role Name*Select Department*Select a departmentDescriptionMax 100 wordsRole PermissionsFullViewCreateEditDeleteMJP managementOrganisation ControlCustomer Relationship ManagementOffersStyle managementOrder managementProduct managementPrice managementCancelAdd Role')]</value>
+      <webElementGuid>11eb43bf-5dc7-446e-aa75-7226e4576124</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

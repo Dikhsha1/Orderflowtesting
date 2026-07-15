@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_ringyopmail.com_font-poppins relativ_f088cb</name>
+   <tag></tag>
+   <elementGuidId>16d88d06-f72f-4bf3-8ea6-73c4fd582b53</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//button[@type='button'])[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>c743d3e3-3b82-4aa4-9514-fe66abd19da8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>font-poppins relative inline-flex items-center justify-center space-x-2 border cursor-pointer w-48 md:w-auto px-4 py-2 rounded bg-white text-premium-black text-base font-normal border-premium-gray-300 border-opacity-25</value>
+      <webElementGuid>7d318e02-97de-4468-8c62-4d84ccc5241b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>d9599766-59f8-480c-9d21-ea93f43d2d57</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Generate ID Card</value>
+      <webElementGuid>60552ab9-af09-4776-a1ff-3e4492b617c0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;poppins_b9471a19-module__dm-O8q__className h-full font-poppins&quot;]/div[@class=&quot;max-w-[1950px] mx-auto&quot;]/div[@class=&quot;poppins_b9471a19-module__dm-O8q__className h-full font-poppins&quot;]/div[@class=&quot;w-full min-h-screen flex flex-1 flex-col transition-all main bg-premium-gray-200 md:ml-72 md:w-[calc(100%-288px)]&quot;]/div[@class=&quot;pl-9 p-6 pt-6 h-full flex flex-1 flex-col&quot;]/div[@class=&quot;mb-6 py-2&quot;]/section[@class=&quot;p-4 flex flex-col md:flex-row items-center justify-between gap-4 md:gap-6&quot;]/div[@class=&quot;flex flex-col md:flex-row gap-2 md:gap-4 w-full md:w-auto justify-end&quot;]/button[@class=&quot;font-poppins relative inline-flex items-center justify-center space-x-2 border cursor-pointer w-48 md:w-auto px-4 py-2 rounded bg-white text-premium-black text-base font-normal border-premium-gray-300 border-opacity-25&quot;]</value>
+      <webElementGuid>1ce64ddc-16e2-49f3-897b-69ef92677046</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//button[@type='button'])[2]</value>
+      <webElementGuid>1a706aa0-3f18-424f-b813-898e8963d549</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='ring@yopmail.com'])[1]/following::button[2]</value>
+      <webElementGuid>10b46a19-1581-4228-a729-64667f449fc8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='--'])[1]/following::button[2]</value>
+      <webElementGuid>a6e762ad-1461-41d6-b7bb-54127683e748</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Personal Information'])[1]/preceding::button[2]</value>
+      <webElementGuid>ae60c3a9-22ed-4526-abeb-9eb3dbcd7edf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Professional Information'])[1]/preceding::button[2]</value>
+      <webElementGuid>70a7eedb-54b8-4532-90ad-7f16ad145d35</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button[2]</value>
+      <webElementGuid>db61ab0b-28f7-4bc9-b0ad-9685d3d4f8b4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'Generate ID Card' or . = 'Generate ID Card')]</value>
+      <webElementGuid>53e306a4-8ce0-45bf-95d4-bffe94a242d0</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

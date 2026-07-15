@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Organisation Control_cursor-pointer flex _3e6365</name>
+   <tag></tag>
+   <elementGuidId>d9b0f26d-36fe-47ca-82ee-a079f8a4ce2e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[contains(text(),'Departments')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>aa8fab58-4269-4968-947c-0e1b5fc48154</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>cursor-pointer flex items-center text-premium-gray-800 font-medium text-sm</value>
+      <webElementGuid>1e3e5684-528f-435e-ba54-329df750ac2a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/setting/organisational-control?tab=departments</value>
+      <webElementGuid>d8e7edf1-bb8c-4168-a49e-9fd0144f542a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Departments</value>
+      <webElementGuid>2a0415dc-b97f-4c31-9860-36db871ec295</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;poppins_b9471a19-module__dm-O8q__className h-full font-poppins&quot;]/div[@class=&quot;max-w-[1950px] mx-auto&quot;]/div[@class=&quot;poppins_b9471a19-module__dm-O8q__className h-full font-poppins&quot;]/div[@class=&quot;w-full min-h-screen flex flex-1 flex-col transition-all main bg-premium-gray-200 md:ml-72 md:w-[calc(100%-288px)]&quot;]/div[@class=&quot;pl-9 p-6 pt-6 h-full flex flex-1 flex-col&quot;]/div[@class=&quot;flex flex-1 flex-col&quot;]/div[@class=&quot;h-full bg-premium-white flex flex-1 flex-col rounded-2xl mt-5&quot;]/div[@class=&quot;p-10 bg-premium-white h-full flex flex-wrap gap-6  rounded-2xl&quot;]/div[@class=&quot;p-5 h-[370px] w-72 bg-premium-white rounded-xl border-[0.5px] border-premium-black-500 border-opacity-50&quot;]/div[@class=&quot;mb-8&quot;]/ul[@class=&quot;space-y-5  pt-8&quot;]/a[@class=&quot;cursor-pointer flex items-center text-premium-gray-800 font-medium text-sm&quot;]</value>
+      <webElementGuid>96bc0eb9-57d6-48e5-93bc-b4baa44c4e82</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>//a[contains(text(),'Departments')]</value>
+      <webElementGuid>a214c45d-1c3b-4ad7-a2ac-b1b927c89a67</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Organisation Control'])[1]/following::a[1]</value>
+      <webElementGuid>a2913677-450a-4c76-8f70-fc9da93f9097</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Price Breakup'])[1]/following::a[1]</value>
+      <webElementGuid>31da4356-eaca-4519-99a9-a5b2303200dd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Roles'])[1]/preceding::a[1]</value>
+      <webElementGuid>be6c396b-3f49-4eb4-a80f-5341b9e4e48a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Employees'])[1]/preceding::a[2]</value>
+      <webElementGuid>e28c55d7-acaf-4a69-985a-3db0271c1570</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Departments']/parent::*</value>
+      <webElementGuid>bb192e33-88ab-4467-9a69-16c53a547fe6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, '/setting/organisational-control?tab=departments')]</value>
+      <webElementGuid>794e19db-0ccb-4308-8dfd-28a7672b0eeb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/ul/a</value>
+      <webElementGuid>3aae707e-6eb4-4502-9cf2-307a841def8e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/setting/organisational-control?tab=departments' and (text() = 'Departments' or . = 'Departments')]</value>
+      <webElementGuid>4164de5d-4885-4636-9d6e-e59bbf0e98fc</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

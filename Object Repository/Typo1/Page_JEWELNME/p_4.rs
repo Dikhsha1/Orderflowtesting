@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_4</name>
+   <tag></tag>
+   <elementGuidId>6d29f61f-94fc-40ea-bc64-29c42b819981</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='Price management'])[1]/following::p[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>4a84d3ab-efc5-42fd-a4a6-02d5752e430a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Cancel</value>
+      <webElementGuid>a0026381-a1f6-4c7b-a73b-9253f0b30697</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;poppins_b9471a19-module__dm-O8q__className h-full font-poppins&quot;]/div[@class=&quot;max-w-[1950px] mx-auto&quot;]/div[@class=&quot;poppins_b9471a19-module__dm-O8q__className h-full font-poppins&quot;]/div[@class=&quot;w-full min-h-screen flex flex-1 flex-col transition-all main bg-premium-gray-200 md:ml-72 md:w-[calc(100%-288px)]&quot;]/div[@class=&quot;pl-9 p-6 pt-6 h-full flex flex-1 flex-col&quot;]/div[@class=&quot;bg-white h-[calc(100%-166px)] rounded-3xl p-5&quot;]/div[5]/div[@class=&quot;h-full overflow-auto no-scrollbar px-10 pb-10 pt-6&quot;]/div[@class=&quot;mb-5&quot;]/form[@class=&quot;flex flex-col h-full font-poppins bg-white  mt-12&quot;]/div[@class=&quot;flex justify-end gap-4 mt-7 max-w-[100%]&quot;]/button[@class=&quot;font-poppins relative inline-flex items-center justify-center space-x-2 border-premium-black cursor-pointer w-[100px] px-3 py-2 rounded-md bg-premium-light-grey-300 text-premium-gray-800 border-0 text-base font-normal min-w-20&quot;]/p[1]</value>
+      <webElementGuid>732aff07-b079-4e7e-a109-178b8daaf186</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Price management'])[1]/following::p[2]</value>
+      <webElementGuid>c25d21eb-c6f2-4636-9a4c-2978592bda69</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Product management'])[1]/following::p[2]</value>
+      <webElementGuid>f392fb04-7ef8-416d-8921-7cc6c6e35ef1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/button/p</value>
+      <webElementGuid>efe57889-033d-40cd-871d-d7a60357ad99</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[(text() = 'Cancel' or . = 'Cancel')]</value>
+      <webElementGuid>e4657f9c-6629-4b37-a90d-e511104d407a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
